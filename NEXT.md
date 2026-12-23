@@ -26,8 +26,8 @@ Don't hand-write these — they're the first consumer of the normalizer.
 ## 3. gh-pages deploy
 `docs/` is currently committed by hand (matches the sibling atlases). Wire a CI step that
 runs `claimdocs render` and publishes, so the published site can't drift from the claim
-graph. First settle how CI gets claimdocs (submodule / editable sibling / published) — the
-placeholder in `.github/workflows/ci.yml` names the options.
+graph. `.github/workflows/ci.yml` already installs claimdocs from a pinned public commit
+and runs `lint` and `verify-basis`; rendering and publishing are what remain.
 
 ## Settled (don't re-litigate)
 - **Vocabulary:** `wired` aliased to canonical `documented` via `canonical:` in
