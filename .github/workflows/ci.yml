@@ -11,6 +11,6 @@ jobs:
         with:
           repository: unpingable/agent_governor
           path: agent_governor
-      - run: pip install "claimdocs @ git+https://github.com/unpingable/claimdocs@16c782d9678b1886d33a8f4e354d9006dc62e70e"
+      - run: pip install "claimdocs @ git+https://github.com/unpingable/claimdocs@8edf4489935dc9fda74aeaeb3b5a44ab1613ce20"
       - run: claimdocs --project . lint
       - run: claimdocs --project . verify-basis --repo agent_gov=agent_governor
